@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>SprintGlobalPay Converter</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <h1>Sprint Currency Converter</h1>
+
+  <section id="convert-section">
+    <h2>Convert Amount</h2>
+    <label>From:
+      <select id="fromCurrency">
+        <option>USD</option>
+        <option>INR</option>
+        <option>SGD</option>
+        <option>EUR</option>
+        <option>GBP</option>
+        <option>JPY</option>
+      </select>
+    </label>
+
+    <label>To:
+      <select id="toCurrency">
+        <option>USD</option>
+        <option>INR</option>
+        <option>SGD</option>
+        <option>EUR</option>
+        <option>GBP</option>
+        <option>JPY</option>
+      </select>
+    </label>
+
+    <label>Amount:
+      <input type="number" id="amount" step="0.01" />
+    </label>
+
+    <button id="convertBtn">Convert</button>
+
+    <p id="convertResult"></p>
+  </section>
+
+  <section id="rate-section">
+    <h2>Exchange Rate</h2>
+    <label>From:
+      <select id="rateFrom">
+        <option>USD</option>
+        <option>INR</option>
+        <option>SGD</option>
+        <option>EUR</option>
+        <option>GBP</option>
+        <option>JPY</option>
+      </select>
+    </label>
+
+    <label>To:
+      <select id="rateTo">
+        <option>USD</option>
+        <option>INR</option>
+        <option>SGD</option>
+        <option>EUR</option>
+        <option>GBP</option>
+        <option>JPY</option>
+      </select>
+    </label>
+
+    <button id="rateBtn">Get Rate</button>
+
+    <p id="rateResult"></p>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>
